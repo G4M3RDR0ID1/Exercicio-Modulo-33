@@ -1,0 +1,76 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Estilo geral da página */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f5f7fa;
+  color: #333;
+}
+
+/* Título principal */
+h1 {
+  margin-bottom: 20px;
+  color: #1d3557;
+}
+
+/* Títulos secundários */
+h2 {
+  margin-bottom: 10px;
+  color: #1d3557;
+}
+
+/* Container principal do sistema */
+.app-container {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+/* Layout dos micros */
+.micro-layout {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+/* Caixa visual para cada micro */
+.micro-box {
+  background: #ffffff;
+  border-radius: 8px;
+  padding: 20px;
+  width: 100%;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* Botão padrão do sistema */
+.button-primary {
+  background-color: #457b9d;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.button-primary:hover {
+  background-color: #1d3557;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+
+  .micro-layout {
+    flex-direction: column;
+  }
+
+  .app-container {
+    margin: 20px;
+    padding: 10px;
+  }
+
+}

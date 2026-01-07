@@ -1,0 +1,67 @@
+/* Container principal do pedido */
+.order-container {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Mensagem quando o pedido está vazio */
+.order-empty {
+  text-align: center;
+  color: #666;
+}
+
+/* Card de cada item do pedido */
+.order-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #f8f9fa;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 12px;
+}
+
+/* Nome do prato */
+.order-item strong {
+  color: #1d3557;
+}
+
+/* Botão remover */
+.remove-button {
+  background-color: #e63946;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.remove-button:hover {
+  background-color: #c1121f;
+}
+
+/* Área de resumo do pedido */
+.order-summary {
+  margin-top: 20px;
+  padding: 12px;
+  text-align: center;
+  background-color: #a8dadc;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+/* Ajuste para telas menores */
+@media (max-width: 768px) {
+
+  .order-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .remove-button {
+    width: 100%;
+  }
+
+}
